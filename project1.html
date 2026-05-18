@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ensiklopedia Otak — Sebastian Yo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    :root{--cream:#f5f0e8;--dark:#1a1a2e;--burgundy:#6b2d3e;--gold:#c9a84c;--muted:#8a7f72;--white:#ffffff;--shadow:0 4px 24px rgba(26,26,46,0.10);--shadow-lg:0 12px 48px rgba(26,26,46,0.16);}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--dark);min-height:100vh;}
+    .top-bar{background:var(--dark);padding:14px 40px;display:flex;justify-content:space-between;align-items:center;}
+    .top-bar a{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:rgba(245,240,232,0.5);text-decoration:none;display:flex;align-items:center;gap:8px;transition:color 0.2s;}
+    .top-bar a:hover{color:var(--gold);}
+    .top-bar a::before{content:'←';}
+    .top-bar span{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(245,240,232,0.25);}
+    .hero{background:linear-gradient(135deg,var(--dark) 0%,#2d1a26 60%,#1a1a2e 100%);padding:72px 40px 80px;text-align:center;position:relative;overflow:hidden;}
+    .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 60%,rgba(201,168,76,0.1) 0%,transparent 65%);}
+    .hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:80px;background:linear-gradient(to top,var(--cream),transparent);}
+    .hero-inner{position:relative;z-index:1;}
+    .hero-badge{display:inline-flex;align-items:center;gap:10px;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:20px;}
+    .hero-badge::before,.hero-badge::after{content:'◆';font-size:6px;opacity:0.5;}
+    .hero-icon{font-size:5rem;display:block;margin-bottom:20px;}
+    .hero-title{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,4.5rem);font-weight:700;color:#f5f0e8;letter-spacing:-1px;margin-bottom:16px;}
+    .hero-title em{color:var(--gold);font-style:italic;display:block;}
+    .hero-desc{font-size:14px;color:rgba(245,240,232,0.55);max-width:520px;margin:0 auto;line-height:1.8;}
+    main{max-width:860px;margin:0 auto;padding:72px 28px 100px;}
+    .section-eyebrow{display:flex;align-items:center;gap:14px;margin-bottom:8px;}
+    .section-num{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);}
+    .section-line{flex:1;height:1px;background:rgba(26,26,46,0.1);}
+    .section-title{font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--dark);margin-bottom:28px;}
+    .desc-card{background:var(--white);border-radius:8px;padding:36px 40px;box-shadow:var(--shadow);border-left:3px solid var(--gold);margin-bottom:48px;}
+    .desc-card p{font-size:15px;line-height:1.9;color:#4a4540;margin-bottom:12px;}
+    .desc-card p:last-child{margin-bottom:0;}
+    .desc-card strong{color:var(--dark);font-weight:600;}
+    .facts-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:rgba(26,26,46,0.06);border-radius:8px;overflow:hidden;margin-bottom:48px;}
+    .fact-card{background:var(--white);padding:28px 20px;text-align:center;}
+    .fact-num{font-family:'Playfair Display',serif;font-size:2.2rem;color:var(--gold);font-style:italic;display:block;margin-bottom:8px;}
+    .fact-label{font-size:12px;color:var(--muted);line-height:1.5;}
+    .back-btn{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;background:var(--dark);color:#f5f0e8;text-decoration:none;border-radius:3px;font-size:11px;letter-spacing:2px;text-transform:uppercase;transition:background 0.2s;}
+    .back-btn:hover{background:var(--burgundy);}
+    .back-btn::before{content:'←';}
+    footer{background:var(--dark);color:#f5f0e8;padding:32px 40px;text-align:center;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(245,240,232,0.3);}
+    @media(max-width:600px){.top-bar{padding:12px 20px;}.hero{padding:48px 20px 60px;}.main{padding:48px 20px;}.facts-grid{grid-template-columns:repeat(2,1fr);}.desc-card{padding:24px;}}
+  </style>
+</head>
+<body>
+<div class="top-bar">
+  <a href="index.html">Kembali ke Beranda</a>
+  <span>Project 01 / 03</span>
+</div>
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">Sebastian Yo &nbsp;·&nbsp; XI IPA 3</div>
+    <span class="hero-icon">🧠</span>
+    <h1 class="hero-title">Ensiklopedia<em>Otak</em></h1>
+    <p class="hero-desc">Mengenal lebih dalam tentang otak manusia — organ paling kompleks di alam semesta yang mengendalikan seluruh aktivitas kita.</p>
+  </div>
+</div>
+<main>
+  <div class="section-eyebrow"><span class="section-num">01 / Deskripsi</span><div class="section-line"></div></div>
+  <h2 class="section-title">Tentang Project Ini</h2>
+  <div class="desc-card">
+    <p><strong>Ensiklopedia Otak</strong> adalah website edukasi yang lahir dari kecintaan saya terhadap neurosains. Terinspirasi dari cita-cita menjadi <strong>neurosurgeon</strong>, project ini menyajikan informasi anatomi dan fungsi otak manusia secara visual dan mudah dipahami — dirancang khusus untuk pelajar SMA.</p>
+    <p>Website ini memuat informasi tentang lobus-lobus otak, mekanisme pemrosesan informasi, serta hubungan antara musik klasik (seperti cello yang saya mainkan) dengan perkembangan kognitif otak. Dibangun sepenuhnya dengan HTML, CSS, dan JavaScript murni.</p>
+  </div>
+  <div class="section-eyebrow"><span class="section-num">02 / Fakta</span><div class="section-line"></div></div>
+  <h2 class="section-title">Fakta Otak Manusia</h2>
+  <div class="facts-grid">
+    <div class="fact-card"><span class="fact-num">86M</span><p class="fact-label">Neuron dalam otak manusia dewasa</p></div>
+    <div class="fact-card"><span class="fact-num">1.4kg</span><p class="fact-label">Rata-rata berat otak manusia</p></div>
+    <div class="fact-card"><span class="fact-num">4</span><p class="fact-label">Lobus utama: Frontal, Parietal, Temporal, Oksipital</p></div>
+    <div class="fact-card"><span class="fact-num">~20%</span><p class="fact-label">Energi tubuh yang dikonsumsi otak setiap hari</p></div>
+  </div>
+  <a href="index.html" class="back-btn">Kembali ke Halaman Utama</a>
+</main>
+<footer>© 2026 Sebastian Yo · Kolese Kanisius · Project TIK</footer>
+<script>
+  console.log("Project 1: Ensiklopedia Otak – Sebastian Yo");
+  alert("Selamat datang di Ensiklopedia Otak! 🧠\nFakta: Otak kamu punya lebih dari 86 miliar neuron!");
+</script>
+</body>
+</html>

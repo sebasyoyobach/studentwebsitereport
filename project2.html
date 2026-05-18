@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cello Corner — Sebastian Yo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    :root{--cream:#f5f0e8;--dark:#1a1a2e;--burgundy:#6b2d3e;--gold:#c9a84c;--muted:#8a7f72;--white:#ffffff;--shadow:0 4px 24px rgba(26,26,46,0.10);--shadow-lg:0 12px 48px rgba(26,26,46,0.16);}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--dark);min-height:100vh;}
+    .top-bar{background:var(--dark);padding:14px 40px;display:flex;justify-content:space-between;align-items:center;}
+    .top-bar a{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:rgba(245,240,232,0.5);text-decoration:none;display:flex;align-items:center;gap:8px;transition:color 0.2s;}
+    .top-bar a:hover{color:var(--gold);}
+    .top-bar a::before{content:'←';}
+    .top-bar span{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(245,240,232,0.25);}
+    .hero{background:linear-gradient(135deg,var(--burgundy) 0%,#2d1a26 50%,var(--dark) 100%);padding:72px 40px 80px;text-align:center;position:relative;overflow:hidden;}
+    .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 60%,rgba(201,168,76,0.12) 0%,transparent 65%);}
+    .hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:80px;background:linear-gradient(to top,var(--cream),transparent);}
+    .hero-inner{position:relative;z-index:1;}
+    .hero-badge{display:inline-flex;align-items:center;gap:10px;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:20px;}
+    .hero-badge::before,.hero-badge::after{content:'◆';font-size:6px;opacity:0.5;}
+    .hero-icon{font-size:5rem;display:block;margin-bottom:20px;}
+    .hero-title{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,4.5rem);font-weight:700;color:#f5f0e8;letter-spacing:-1px;margin-bottom:16px;}
+    .hero-title em{color:var(--gold);font-style:italic;display:block;}
+    .hero-desc{font-size:14px;color:rgba(245,240,232,0.55);max-width:520px;margin:0 auto;line-height:1.8;}
+    main{max-width:860px;margin:0 auto;padding:72px 28px 100px;}
+    .section-eyebrow{display:flex;align-items:center;gap:14px;margin-bottom:8px;}
+    .section-num{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);}
+    .section-line{flex:1;height:1px;background:rgba(26,26,46,0.1);}
+    .section-title{font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--dark);margin-bottom:28px;}
+    .desc-card{background:var(--white);border-radius:8px;padding:36px 40px;box-shadow:var(--shadow);border-left:3px solid var(--gold);margin-bottom:48px;}
+    .desc-card p{font-size:15px;line-height:1.9;color:#4a4540;margin-bottom:12px;}
+    .desc-card p:last-child{margin-bottom:0;}
+    .desc-card strong{color:var(--dark);font-weight:600;}
+    .posts{display:flex;flex-direction:column;gap:2px;border-radius:8px;overflow:hidden;background:rgba(26,26,46,0.06);margin-bottom:48px;}
+    .post{background:var(--white);padding:24px 28px;display:flex;align-items:center;gap:24px;transition:background 0.2s;}
+    .post:hover{background:#fdfaf5;}
+    .post-icon{font-size:2rem;flex-shrink:0;width:48px;text-align:center;}
+    .post-title{font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--dark);margin-bottom:4px;}
+    .post-desc{font-size:13px;color:var(--muted);line-height:1.6;}
+    .back-btn{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;background:var(--dark);color:#f5f0e8;text-decoration:none;border-radius:3px;font-size:11px;letter-spacing:2px;text-transform:uppercase;transition:background 0.2s;}
+    .back-btn:hover{background:var(--burgundy);}
+    .back-btn::before{content:'←';}
+    footer{background:var(--dark);padding:32px 40px;text-align:center;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(245,240,232,0.3);}
+    @media(max-width:600px){.top-bar{padding:12px 20px;}.hero{padding:48px 20px 60px;}.desc-card{padding:24px;}.post{flex-direction:column;align-items:flex-start;gap:12px;}}
+  </style>
+</head>
+<body>
+<div class="top-bar">
+  <a href="index.html">Kembali ke Beranda</a>
+  <span>Project 02 / 03</span>
+</div>
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">Sebastian Yo &nbsp;·&nbsp; XI IPA 3</div>
+    <span class="hero-icon">🎻</span>
+    <h1 class="hero-title">Cello<em>Corner</em></h1>
+    <p class="hero-desc">Blog mini tentang perjalanan bermain cello, musik klasik, dan konser-konser yang mewarnai hidup saya.</p>
+  </div>
+</div>
+<main>
+  <div class="section-eyebrow"><span class="section-num">01 / Deskripsi</span><div class="section-line"></div></div>
+  <h2 class="section-title">Tentang Project Ini</h2>
+  <div class="desc-card">
+    <p><strong>Cello Corner</strong> adalah blog mini yang mendokumentasikan perjalanan saya bermain cello. Sejak kecil saya jatuh cinta dengan suara cello yang dalam dan hangat — instrumen yang paling ekspresif untuk mengungkapkan emosi.</p>
+    <p>Di sini saya berbagi tips berlatih, lagu-lagu klasik yang saya rekomendasikan, serta pengalaman mengikuti dan tampil dalam konser musik. Project ini juga membuktikan bahwa musik dan sains bisa berjalan berdampingan — riset neurosains membuktikan bermain alat musik meningkatkan kemampuan kognitif secara signifikan.</p>
+  </div>
+  <div class="section-eyebrow"><span class="section-num">02 / Artikel</span><div class="section-line"></div></div>
+  <h2 class="section-title">Catatan & Artikel</h2>
+  <div class="posts">
+    <div class="post"><div class="post-icon">🎵</div><div><div class="post-title">Tips Berlatih Cello untuk Pemula</div><p class="post-desc">Postur tubuh yang benar, cara memegang busur, dan jadwal latihan efektif agar cepat berkembang.</p></div></div>
+    <div class="post"><div class="post-icon">🎼</div><div><div class="post-title">5 Lagu Klasik Wajib untuk Cello</div><p class="post-desc">Dari Bach Suite No.1 hingga Dvorak Cello Concerto — daftar lagu ikonik yang harus kamu coba.</p></div></div>
+    <div class="post"><div class="post-icon">🎪</div><div><div class="post-title">Pengalaman Konser Pertamaku</div><p class="post-desc">Momen tak terlupakan saat pertama kali tampil di depan ratusan penonton dan pelajaran yang saya petik.</p></div></div>
+    <div class="post"><div class="post-icon">🧪</div><div><div class="post-title">Musik & Otak: Perspektif Neurosains</div><p class="post-desc">Bagaimana bermain alat musik mengubah struktur otak — dari sudut pandang calon dokter.</p></div></div>
+  </div>
+  <a href="index.html" class="back-btn">Kembali ke Halaman Utama</a>
+</main>
+<footer>© 2026 Sebastian Yo · Kolese Kanisius · Project TIK</footer>
+<script>
+  console.log("Project 2: Cello Corner – Sebastian Yo");
+  const jam = new Date().getHours();
+  const saran = jam>=6&&jam<12?"Pagi yang sempurna untuk berlatih! 🌅":jam>=12&&jam<18?"Sore hari adalah waktu favorit berlatih cello! 🎻":"Malam ini cocok untuk mendengarkan musik klasik 🌙";
+  alert("Selamat datang di Cello Corner 🎻\n\n" + saran);
+</script>
+</body>
+</html>
